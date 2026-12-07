@@ -21,7 +21,10 @@ chsh -s /bin/bash
 Ensure **`tmux`** and **`vim`** are installed:
 
 ```bash
-# On macOS (via Homebrew)
+# On macOS (via Homebrew) (Make sure Homebrew is installed "brew --version", otherwise
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.bash_profile && eval "$(/opt/homebrew/bin/brew shellenv)"
+brew update && brew upgrade
 brew install tmux vim
 
 # On Ubuntu / Debian / EC2
