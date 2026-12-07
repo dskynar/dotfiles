@@ -127,6 +127,8 @@ xcode-select --install
 
 echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.bash_profile && eval "$(/opt/homebrew/bin/brew shellenv)"
 
+brew update && brew upgrade
+
 which brew
 
 # Add Homebrew to PATH for the current session (Apple Silicon Mac)
