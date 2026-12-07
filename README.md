@@ -12,7 +12,7 @@ When setting up a brand-new laptop or dropping into a fresh EC2 instance, follow
 
 ### 1. Install Prerequisites & Set Default Shell
 
-On macOS, switch your shell to Bash:
+On macOS, switch your shell to Bash (Activate Admin by request, run sudo chsh -s /bin/bash my_user):
 ```bash
 chsh -s /bin/bash
 
