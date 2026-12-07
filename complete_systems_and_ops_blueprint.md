@@ -459,11 +459,11 @@ output "instance_public_ip" {
 ```bash
 MY_PUBLIC_IP="$(curl -s https://checkip.amazonaws.com)/32"
 
-aws sso login --profile AdministratorAccess-101260246565
+aws sso login --profile AdministratorAccess-xxxxxxxxxxxx
 
 terraform init
 terraform apply \
-  -var="aws_profile=AdministratorAccess-101260246565" \
+  -var="aws_profile=AdministratorAccess-xxxxxxxxxxxx" \
   -var="aws_region=eu-central-1" \
   -var="my_ip=$MY_PUBLIC_IP" \
   -var="key_name=macbook-personal-key" \
