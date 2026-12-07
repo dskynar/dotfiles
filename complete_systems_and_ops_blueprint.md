@@ -123,7 +123,11 @@ Install base developer utilities and create required configuration directories:
 # --- Install Xcode Command Line Tools, Homebrew, and AWS CLI v2 ---
 xcode-select --install
 
-/bin/bash -c "$(curl -fsSL [https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh](https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh))"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.bash_profile && eval "$(/opt/homebrew/bin/brew shellenv)"
+
+which brew
 
 # Add Homebrew to PATH for the current session (Apple Silicon Mac)
 eval "$(/opt/homebrew/bin/brew shellenv)"
