@@ -34,7 +34,7 @@ sudo apt update && sudo apt install tmux vim -y
 
 ### 2. Clone the Repository
 
-Clone the repo into your personal projects folder:
+Finalize [Step 2: Machine Key Pairs - AWS & Github Setup](complete_systems_and_ops_blueprint.md#-step-2-machine-key-pairs---aws--github-setup) and Clone the repo into your personal projects folder:
 
 ```bash
 mkdir -p ~/Projects/{Personal,Work}
