@@ -37,6 +37,7 @@ sudo apt update && sudo apt install tmux vim -y
 Clone the repo into your personal projects folder:
 
 ```bash
+mkdir -p ~/Projects/{Personal,Work}
 git clone git@github-personal:dskynar/dotfiles.git ~/Projects/Personal/dotfiles
 
 ```
