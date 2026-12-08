@@ -205,7 +205,9 @@ EOF
 # ==============================================================================
 # TRAINING
 # ==============================================================================
-export CHAMP131=$(~/Projects/Personal/Source/CHAMP-131_AWC)
+export CHAMP131="/Users/dskynar/Projects/Personal/Source/CHAMP-131_AWC"
+cd "$CHAMP131"
+
 # ==============================================================================
 # MACOS SPECIFIC SETTINGS
 # ==============================================================================
@@ -222,6 +224,7 @@ if [[ "$OSTYPE" == "darwin"* ]]; then
 
     # Kubernetes (kubectl) Configuration
     alias k='kubectl'
+    alias c='clear'
     source <(kubectl completion bash)
     complete -o default -F __start_kubectl k
 
