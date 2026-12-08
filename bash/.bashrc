@@ -173,6 +173,39 @@ priedit() {
     fi
     popd > /dev/null || return
 }
+
+onote() {
+  local vault="$HOME/Projects/Personal/My_Unified_Vault/01_General/"
+  local slug=$(echo "$*" | tr '[:upper:]' '[:lower:]' | tr ' ' '-' | tr -cd '[:alnum:]-')
+  local date_str=$(date +%Y-%m-%d)
+  local file="$vault/3_Journal/${date_str}-${slug}.md"
+
+  cat <<EOF > "$file"
+---
+title: $*
+date: $date_str
+tags: [inbox]
+---
+
+# $*
+
+## Links
+- [Daily Note](../daily/${date_str}.md)
+
+## Notes
+EOF
+
+  # Open in Vim inside a new tmux window if inside tmux
+  if [ -n "$TMUX" ]; then
+    tmux new-window -n "note:$slug" "nvim '$file'"
+  else
+    vim "$file"
+  fi
+}
+# ==============================================================================
+# TRAINING
+# ==============================================================================
+export CHAMP131=$(~/Projects/Personal/Source/CHAMP-131_AWC)
 # ==============================================================================
 # MACOS SPECIFIC SETTINGS
 # ==============================================================================
